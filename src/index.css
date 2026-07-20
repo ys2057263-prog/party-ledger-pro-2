@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Keyframes and animation classes */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes slideIn {
+    from {
+      transform: translateY(12px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-in {
+    animation: slideIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+/* Print Overrides */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  
+  /* Hide interactive screen-only elements */
+  .print\:hidden,
+  #app-sidebar,
+  #header-actions,
+  #report-filters-panel,
+  #toast-wrapper,
+  #form-add-party-btn,
+  #ledger-form-col {
+    display: none !important;
+  }
+
+  /* Make containers full width for print layout */
+  main,
+  #reports-view,
+  #reports-content-col,
+  #reports-card,
+  #report-table-scroll,
+  #report-statement-table {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  tr {
+    page-break-inside: avoid !important;
+  }
+
+  th, td {
+    border: 1px solid #e2e8f0 !important;
+    padding: 8px !important;
+  }
+}
+
+/* ==========================================
+   ELEGANT DARK MODE OVERRIDES
+   ========================================== */
+.dark {
+  color-scheme: dark;
+}
+
+.dark #app-root {
+  background-color: #070d20 !important;
+}
+
+.dark main {
+  background-color: #0b1329 !important;
+}
+
+.dark #dashboard-view,
+.dark #settings-view,
+.dark #reports-view,
+.dark #ledger-view,
+.dark #search-view,
+.dark #backup-view,
+.dark #users-view,
+.dark #party-statements-view {
+  background-color: #070d20 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Header text and standard labels */
+.dark h2, 
+.dark h3, 
+.dark h4,
+.dark .text-slate-800,
+.dark .text-slate-700 {
+  color: #f8fafc !important;
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Card overrides */
+.dark .bg-white {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+}
+
+.dark .border-slate-200,
+.dark .border-slate-100 {
+  border-color: #1e293b !important;
+}
+
+/* Form controls and inputs */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+.dark input::placeholder {
+  color: #64748b !important;
+}
+
+/* Tables */
+.dark table {
+  border-color: #1e293b !important;
+}
+
+.dark th {
+  background-color: #0f172a !important;
+  color: #cbd5e1 !important;
+  border-color: #1e293b !important;
+}
+
+.dark td {
+  border-color: #1e293b !important;
+  color: #e2e8f0 !important;
+}
+
+/* Hover effects */
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1e293b !important;
+}
+
+.dark .bg-slate-50\/70,
+.dark .bg-slate-50\/75,
+.dark .bg-slate-50 {
+  background-color: #0f172a !important;
+}
+
+.dark .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+.dark .border-emerald-100,
+.dark .bg-emerald-50,
+.dark .text-emerald-800 {
+  border-color: #064e3b !important;
+  background-color: #022c22 !important;
+  color: #a7f3d0 !important;
+}
+
+

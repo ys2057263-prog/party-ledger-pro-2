@@ -1,0 +1,6 @@
+{
+  "name": "Party Ledger Pro",
+  "description": "Professional bookkeeping and debit/credit ledger manager (Diya/Liya) with real-time statistics, CSV reports, offline backup, and dynamic financial charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
